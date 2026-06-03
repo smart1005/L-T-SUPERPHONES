@@ -448,7 +448,7 @@
 
   /* FLOATING WHATSAPP */
   .whatsapp-float {
-    position: fixed; bottom: 32px; right: 32px; z-index: 999;
+    position: fixed; bottom: 32px; left: 32px; z-index: 999;
     width: 58px; height: 58px; background: #25D366;
     border-radius: 50%; display: flex; align-items: center; justify-content: center;
     box-shadow: 0 8px 30px rgba(37,211,102,0.4);
@@ -459,7 +459,7 @@
   @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
   .whatsapp-float svg { width: 28px; height: 28px; fill: #fff; }
   .whatsapp-tooltip {
-    position: absolute; right: 70px; background: var(--card);
+    position: absolute; left: 70px; background: var(--card);
     border: 1px solid var(--border); padding: 8px 14px;
     font-size: 0.75rem; color: var(--white); white-space: nowrap;
     border-radius: 4px; opacity: 0; transition: opacity 0.3s;
